@@ -1,0 +1,16 @@
+{
+    "name": "com.gcg.simplexity.core",
+    "rootNamespace": "GrumpyCatGames.Simplexity.Core",
+    "references": [
+        "com.gcg.simplexity.common"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

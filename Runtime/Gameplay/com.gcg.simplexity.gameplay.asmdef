@@ -1,0 +1,17 @@
+{
+    "name": "com.gcg.simplexity.gameplay",
+    "rootNamespace": "GrumpyCatGames.Simplexity.Gameplay",
+    "references": [
+        "GUID:a4528add049184cceb678839798817d9",
+        "GUID:ed5de1380870646b4b7ad1fae0eb35cb"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
